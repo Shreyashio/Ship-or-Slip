@@ -21,7 +21,7 @@ export const FRIENDBOT_URL = 'https://friendbot.stellar.org'
 
 // Fixed testnet vault address that receives staked XLM.
 // Replace with your own testnet account before deploying.
-export const VAULT_ADDRESS = 'GCEZWKCA5VFDNULFLFT5YCLYEQ2ZV7AJ4LELBU54SXOKHTVA2KXWU7BF'
+export const VAULT_ADDRESS = 'GAXOLEEXEXRNOTYRAB44C3JVTP2HYX363HBU66TM424RODBJDKD7ABKJ'
 
 const server = new Horizon.Server(HORIZON_TESTNET_URL)
 
